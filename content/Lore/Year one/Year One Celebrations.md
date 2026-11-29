@@ -76,3 +76,49 @@ Submission:
 ![[nhatthao#Writing]]
 
 ![[hekapider#Writing]]
+
+![[changminglai#Writing]] 
+
+
+
+### Photo Submission
+
+![[y1 f01.png|640]]
+![[y1 f02.png|640]]
+![[y1 f03.jpg|640]]
+![[y1 f04.png|640]]
+![[y1 f05.png|640]]
+![[y1 f06.png|640]]
+![[y1 f07.png|640]]
+![[y1 f08.jpeg|640]]
+![[y1 f09.png|640]]
+![[y1 f10.png|640]]
+![[y1 f11.jpg|640]]
+![[y1 f12.jpg|640]]
+![[y1 f13.png|640]]
+![[y1 f14.jpg|640]]
+![[y1 f15.png|640]]
+![[y1 f16.png|640]]
+![[y1 f17.png|640]]
+
+### Fashion Submission
+
+![[y1 p01.png|640]]
+![[y1 p02.jpg|640]]
+![[y1 p03.png|640]]
+![[y1 p04.jpg|640]]
+![[y1 p05.jpg|640]]
+![[y1 p06.png|640]]
+![[y1 p07.png|640]]
+![[y1 p08.jpg|640]]
+![[y1 p09.png|640]]
+![[y1 p10.jpg|640]]
+![[y1 p11.jpg|640]]
+![[y1 p12.jpg|640]]
+![[y1 p13.jpg|640]]
+![[y1 p14.png|640]]
+![[y1 p15.png|640]]
+![[y1 p16.png|640]]
+![[y1 p17.png|640]]
+![[y1 p18.jpg|640]]
+![[y1 px.png|640]]

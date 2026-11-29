@@ -69,3 +69,10 @@ Ext Description:  null
 # Lore
 ## Reference Sheet
 
+
+---
+## Year One contest entry
+
+### Writing
+
+[[Gloating-ChangMingLai.pdf]] by chang

@@ -20,6 +20,8 @@ img: "[[guild.png]]"
 ![[guild splash.png]]
 
 ---
+![[Year One Celebrations#Photo Submission]]
+![[Year One Celebrations#Fashion Submission]]
 ![[Year One Celebrations#Writing Submission]]
 
 
