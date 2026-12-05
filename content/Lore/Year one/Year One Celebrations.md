@@ -85,7 +85,9 @@ Submission:
 
 ![[weiyun 组玮芸#Writing]]
 
-### Photo Submission
+![[jinbanruo#Writing]]
+
+### Fashion Submission
 
 ![[y1 f01.png|640]]
 ![[y1 f02.png|640]]
@@ -105,7 +107,7 @@ Submission:
 ![[y1 f16.png|640]]
 ![[y1 f17.png|640]]
 
-### Fashion Submission
+### Photo Submission
 
 ![[y1 p01.png|640]]
 ![[y1 p02.jpg|640]]
