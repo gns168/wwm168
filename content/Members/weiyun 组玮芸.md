@@ -90,4 +90,9 @@ Ext Description:  null
 
 ![[weiyun_ref3.png]]
 
+---
+## Year One contest entry
 
+### Writing
+
+[[The Heavenly Art of building a temple without going crazy in the process.pdf]] by wei

@@ -74,3 +74,10 @@ Ext Description:  null
 
 ---
 ![[Beef Origins]]
+
+---
+## Year One contest entry
+
+### Writing
+
+[[Another GVG without Beef.pdf]] by beef
