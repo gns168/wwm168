@@ -42,7 +42,7 @@ Thank you to all of the sponsors and organizers.  Congratulations to all of the 
 4. Monthly Pass: 
 
 ## PHOTOGRAPHY COMPETITION
-1. 60 Pearl Skin: 
+1. 60 Pearl Skin: [[cai cai 采采卷耳]] [[小卢宝|Xiao]] [[weiyun 组玮芸]] [[soulren|Soul]] [[beef 牛雨瀮|beef]] [[gnsyiliuba]] [[meijialin]] [[lonerexlapis]] [[jinbanruo]] [[gongshangjue]] [[dongfunbubai]] [[dajhi]] [[baoyu 宝玉|Baoyu]] [[hekapider]] [[changminglai]] [[faeonix|Fae]] [[Nimm-]] [[nhatthao]] [[avenuex 顾明]]
 2. Skin: [[cai cai 采采卷耳]]
 ![[y1 p01.png]]
 
