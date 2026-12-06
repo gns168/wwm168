@@ -1,4 +1,40 @@
 
+
+### AvenueXtra One Year Celebration
+
+#### Contests
+* Details in Discord or [[Year One Celebrations]]
+	* Thank you to all of the sponsors and organizers.  Congratulations to all of the winners
+* Celebration Draws by [[avenuex 顾明|Leader]]
+	* Battle Passes: [[gns]], [[soulren|Soul]], [[lonerexlapis|LoneRexLapis]], [[weiyun 组玮芸]], [[dongfunbubai|DongFanBuBai]], [[hekapider|heka]]
+	* 2580 Skin
+	* Monthly Passes
+* Photography by [[SweatyAura]]
+	* 20x60 Pearl Participants 
+	* 1280 Skin for winning
+* Fashion Competition by [[gleefulboidae]]
+	* BP
+* Writing Submissions by [[yibaishi]], [[LaoLongfeng]], [[faeonix]]
+	* BP
+
+
+### Lore
+
+A huge thanks to the the lore scribes [[yibaishi]], [[Nimm-|Nimm]] and [[hekapider|heka]].
+
+Enjoy their latest stories here
+
+[[yibaishi]] 
+- [[A Full Month of Obedience - WWM Fanfic - Y.pdf]]
+- [[The Chipped Cup - WWM Fanfic - Y.pdf]]
+[[Nimm-|Nimm]] 
+- [[Reader x Uncle Chen Fan Fic Ideas.pdf]]
+[[hekapider|heka]] 
+- [[Haoyu and Rex Ship_Part One.docx.pdf]], [[The Bucket of Water.pdf]]
+[[faeonix|Fae]] 
+- [[Faeonix_The_Runaway_Empress.pdf]]
+
+
 ### GVG Season - Forged Ahead
 
 * Congratulations to the guild for getting to "Jesting God".  

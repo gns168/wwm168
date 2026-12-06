@@ -1,6 +1,41 @@
-Thank you to all of the sponsors and organizers.  Congratulations to all of the winners
+## Final Lore entry
+
+As told by [[lonerexlapis]]:
+
+On an auspicious day—the sixth of the twelfth month in the year two thousand and twenty-six—the **Twelve-Six Cosmic Syzygy** came to pass. Beneath that rare alignment, the very fabric of time and space bent, leaving reality subtly, irrevocably altered.  via gemini
+
+## Titles 
+### 长老
+Congrats to the following Elders that were with [[avenuex 顾明|Leader]] from the start
+- Zero day elder: [[Jianggui]]
+- Day one elder: [[Serilmpala]] [[gongshangjue]] [[baoyu 宝玉|Baoyu]] [[faeonix|Fae]] [[dongfunbubai]] [[rasamalai]]
+
+### 拱菜社猪, 在逃白菜
+A joke between [[leader]] (拱菜社猪) and [[cai cai 采采卷耳]] (在逃白菜)
+	- Leader is the pig that is foraging for vegetable, 猪拱白菜
+	- Since leader convinced cai to come to Canada, but it's been 8 years since have become friends but have not met, thus cai is the 白菜 that leader is looking for
+
+### 缺钱总管 [[gnsyiliuba]]
+- 缺钱 lack of money, 总管 butler, for answering everyone's call and being broke all the time
+### 糊涂战神 [[dongfunbubai]]
+- 糊涂confused, bewildered, 战神 god of war, for chasing heirloom stats, doing count downs the wrong way, and "let me change something real quick"
+### 躺枪师兄 [[lonerexlapis]]
+- 躺枪literally meaning lie down spear, here it means someone who is innocent but always takes the blame,师兄is sect older brother, so this is for he dies by ping always at half time and can't even have his name cause he is called dfbb
+### 出图仙人 [[hekapider]]
+- 出图 out put pictures 仙人Immortal, for giving us too many cute emotes and ai pictures
+### 有肌王子 [[soulren|Soul]]
+- 有肌have muscle王子 prince, 有肌sounds exactly the same as 有机, which means organic, so a prince with muscle who is wholesome, i thought 腹肌王子 first, 腹肌being abs, but then thought it was too on the nose
+### 能工窍酱 [[weiyun 组玮芸]]
+- comes from idiom 能工巧匠， meaning a greatly skilled craftsman, i change 巧 to 窍， only tonally different, 窍 is the name for harmonic core in chinese 八音窍，cause weiyun also has cores
+### 天外豪氪 [[SweatyAura]]
+- 天外 dropped out of sky 豪氪 generous guest, 豪客 is the real chinese word that means a generous guest, i swapped 氪for客， as 氪金 in chinese means spend a lot of money usually in games, so aura is a whale who dropped out of the sky to our guild
+### 常乐施主 [[gleefulboidae]], [[yibaishi]], [[LaoLongfeng]]
+- Glee's initial title is 常乐施主，always happy donor, for battlepass contribution, then yi and lao wanted to do that for writing too, so i initially made a title for them each, 破阵夫人 and 推塔将军，breaking through lady and push the tower down general, but then guild has a limit of how many titles you can have, i can only put them all under 常乐施主
+### 浴血女凰 [[faeonix|Fae]]
+- 浴血is the chinese name for the legend difficulty mode, literally meaning bathed in blood, 女凰sounds the same as 女皇，which is empress, 凰 is a female phoenix
 
 ## Award Season 
+Thank you to all of the sponsors and organizers.  Congratulations to all of the winners
 1. BP: [[gns]], [[soulren|Soul]], [[lonerexlapis|LoneRexLapis]], [[weiyun 组玮芸]], [[dongfunbubai|DongFanBuBai]], [[hekapider|heka]]
 2. BP: 
 3. Skin: 
@@ -8,10 +43,12 @@ Thank you to all of the sponsors and organizers.  Congratulations to all of the 
 
 ## PHOTOGRAPHY COMPETITION
 1. 60 Pearl Skin: 
-2. Skin: 
+2. Skin: [[cai cai 采采卷耳]]
+![[y1 p01.png]]
 
 ## FASHION COMPETITION
-1. BP: 
+1. BP: [[faeonix]]
+![[y1 f16.png]]
 
 ## Writing Submissions
 1. BP: 
@@ -87,45 +124,45 @@ Submission:
 
 ![[jinbanruo#Writing]]
 
-### Fashion Submission
-
-![[y1 f01.png|640]]
-![[y1 f02.png|640]]
-![[y1 f03.jpg|640]]
-![[y1 f04.png|640]]
-![[y1 f05.png|640]]
-![[y1 f06.png|640]]
-![[y1 f07.png|640]]
-![[y1 f08.jpeg|640]]
-![[y1 f09.png|640]]
-![[y1 f10.png|640]]
-![[y1 f11.jpg|640]]
-![[y1 f12.jpg|640]]
-![[y1 f13.png|640]]
-![[y1 f14.jpg|640]]
-![[y1 f15.png|640]]
-![[y1 f16.png|640]]
-![[y1 f17.png|640]]
-
 ### Photo Submission
 
-![[y1 p01.png|640]]
-![[y1 p02.jpg|640]]
-![[y1 p03.png|640]]
-![[y1 p04.jpg|640]]
-![[y1 p05.jpg|640]]
-![[y1 p06.png|640]]
-![[y1 p07.png|640]]
-![[y1 p08.jpg|640]]
-![[y1 p09.png|640]]
-![[y1 p10.jpg|640]]
-![[y1 p11.jpg|640]]
-![[y1 p12.jpg|640]]
-![[y1 p13.jpg|640]]
-![[y1 p14.png|640]]
-![[y1 p15.png|640]]
-![[y1 p16.png|640]]
-![[y1 p17.png|640]]
-![[y1 p18.jpg|640]]
-![[y1 px.png|640]]
-![[y1 px2.png|640]]
+![[y1 f01.png|320]] [[soulren]] 
+![[y1 f02.png|320]] [[baoyu 宝玉|Baoyu]]
+![[y1 f03.jpg|320]] [[lonerexlapis]]
+![[y1 f04.png|320]] [[gnsyiliuba]]
+![[y1 f05.png|320]] [[hekapider|heka]]
+![[y1 f06.png|320]] [[weiyun 组玮芸]]
+![[y1 f07.png|320]] [[dajhi]]
+![[y1 f08.jpeg|320]] 
+![[y1 f09.png|320]] [[jinbanruo]]
+![[y1 f10.png|320]] [[meijialin]]
+![[y1 f11.jpg|320]] [[nhatthao]]
+![[y1 f12.jpg|320]] [[beef 牛雨瀮|beef]]
+![[y1 f13.png|320]] [[SweatyAura]]
+![[y1 f14.jpg|320]] [[cai cai 采采卷耳]]
+![[y1 f15.png|320]] [[changminglai|ChangMingLai]]
+![[y1 f16.png|320]] [[faeonix]]
+![[y1 f17.png|320]] [[Nimm-|Nimm]]
+
+### Fashion Submission
+
+![[y1 p01.png|320]] [[cai cai 采采卷耳]]
+![[y1 p02.jpg|320]] [[小卢宝|Xiao]]
+![[y1 p03.png|320]] [[weiyun 组玮芸]]
+![[y1 p04.jpg|320]] [[soulren|Soul]]
+![[y1 p05.jpg|320]] [[beef 牛雨瀮|beef]]
+![[y1 p06.png|320]] [[gnsyiliuba]]
+![[y1 p07.png|320]] [[meijialin]]
+![[y1 p08.jpg|320]] [[lonerexlapis]]
+![[y1 p09.png|320]] [[jinbanruo]]
+![[y1 p10.jpg|320]] [[gongshangjue]]
+![[y1 p11.jpg|320]] [[dongfunbubai]]
+![[y1 p12.jpg|320]] [[dajhi]]
+![[y1 p13.jpg|320]] [[baoyu 宝玉|Baoyu]]
+![[y1 p14.png|320]] [[hekapider]]
+![[y1 p15.png|320]] [[changminglai]]
+![[y1 p16.png|320]] [[faeonix|Fae]]
+![[y1 p17.png|320]] [[Nimm-]]
+![[y1 p18.jpg|320]] [[nhatthao]]
+![[y1 px.png|320]] [[avenuex 顾明]]
+![[y1 px2.png|320]] [[SweatyAura]]
