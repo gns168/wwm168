@@ -3,6 +3,7 @@ GameID: "1015699037"
 Timezone (UTC): UTC-4
 aliases:
   - "168"
+  - 缺钱总管
 Alt:
   - "[[gns]]"
 Masked Troupe name:
@@ -46,6 +47,7 @@ Ext Description: |-
   Public playlist of fightclub founders and gns/168 play attemps
 WWM Player: true
 steam: "800404825"
+Guild Title: 缺钱总管
 ---
 Gameid: 1015699037
 Alias: 168
@@ -83,3 +85,8 @@ Public playlist of fightclub founders and gns/168 play attemps
 ---
 # Lore
 ![[gnsyiliuba lore]]
+
+# Year One Title
+### 缺钱总管 [[gnsyiliuba]]
+- 缺钱 lack of money, 总管 butler, for answering everyone's call and being broke all the time
+![[gns 缺钱总管.jpg]]

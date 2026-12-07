@@ -3,6 +3,7 @@ GameID: "2056718470"
 aka: GongShangjue
 aliases:
   - GongShangjue
+  - 长老
 Alt:
 Timezone (UTC): UTC+2
 Masked Troupe name: RedTurtle

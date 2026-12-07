@@ -6,6 +6,7 @@ aliases:
   - AvenueX
   - Leader
   - Guild Master
+  - 拱菜社猪
 Alt:
 Masked Troupe name:
 Path - main:

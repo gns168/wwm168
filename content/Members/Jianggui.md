@@ -3,6 +3,7 @@ title:
 draft: false
 GameID:
 aliases:
+  - 大长老
 Alt:
 Timezone (UTC):
 Masked Troupe name:

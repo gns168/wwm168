@@ -5,6 +5,8 @@ img: "[[cai1.jpg]]"
 cover: "![[cai1.jpg]]"
 WWM Player: true
 Guild Title: 在逃白菜
+aliases:
+  - 在逃白菜
 ---
 
 

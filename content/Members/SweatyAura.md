@@ -3,6 +3,7 @@ title:
 draft: false
 GameID:
 aliases:
+  - 天外豪氪
 Alt:
 Timezone (UTC):
 Masked Troupe name:
@@ -50,6 +51,7 @@ cover: "![[guild.png]]"
 WWM Player: true
 homestead:
 steam:
+Guild Title: 天外豪氪
 ---
 # Profile
 
@@ -84,3 +86,6 @@ undefined
 # Lore
 ## Reference Sheet
 
+# Year One Title
+### 天外豪氪 [[SweatyAura]]
+- 天外 dropped out of sky 豪氪 generous guest, 豪客 is the real chinese word that means a generous guest, i swapped 氪for客， as 氪金 in chinese means spend a lot of money usually in games, so aura is a whale who dropped out of the sky to our guild

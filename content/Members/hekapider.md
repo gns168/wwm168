@@ -3,6 +3,7 @@ GameID: "1045179371"
 Timezone (UTC): UTC-7
 aliases:
   - heka
+  - 躺枪师兄
 Alt:
 Path - main:
   - Silkbind - Jade
@@ -38,6 +39,7 @@ img: "[[hekapider.png]]"
 cover: "![[hekapider.png]]"
 WWM Player: true
 steam: "208301103"
+Guild Title: 躺枪师兄
 ---
 
 Gameid: 1045179371
@@ -93,3 +95,8 @@ Ext Description:  Link to the fanfiction about Hekapider's harem adventures!
 ### Writing
 
 [[A Toast.pdf]] by heka
+
+# Year One Title
+### 出图仙人 [[hekapider]]
+- 出图 out put pictures 仙人Immortal, for giving us too many cute emotes and ai pictures
+![[heka 出图仙人.jpg]]

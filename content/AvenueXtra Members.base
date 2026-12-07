@@ -6,6 +6,7 @@ views:
         - note["WWM Player"] == true
     order:
       - file.name
+      - Guild Title
       - Timezone (UTC)
       - GameID
       - steam
@@ -35,6 +36,7 @@ views:
       - img
       - cover
       - WWM Player
+      - Guild Position
     sort:
       - property: Timezone (UTC)
         direction: ASC

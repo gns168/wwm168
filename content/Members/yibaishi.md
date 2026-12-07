@@ -1,6 +1,8 @@
 ---
 GameID: "2015704079"
-aliases: YiBaiShi
+aliases:
+  - YiBaiShi
+  - 破阵夫人
 Alt:
   - "[[ErBaiShi]]"
 Timezone (UTC): UTC+2
@@ -39,6 +41,7 @@ cover: "![[yibaishi.png]]"
 Guild Position:
   - Commander
 WWM Player: true
+Guild Title: 破阵夫人
 ---
 ---
 
@@ -88,3 +91,7 @@ Ext Description:  null
 ### Writing
 
 [[Guild Anniversary Letter YiBaishi.pdf]] by yi
+
+# Year One Title
+### 破阵夫人 and  推塔将军 [[yibaishi]] [[LaoLongfeng]]
+-  yi and lao wanted to do that for writing too, so i initially made a title for them each, 破阵夫人 and 推塔将军，breaking through lady and push the tower down general, but then guild has a limit of how many titles you can have, i can only put them all under 常乐施主

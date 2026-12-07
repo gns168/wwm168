@@ -15,33 +15,26 @@ A joke between [[leader]] (拱菜社猪) and [[cai cai 采采卷耳]] (在逃白
 	- Leader is the pig that is foraging for vegetable, 猪拱白菜
 	- Since leader convinced cai to come to Canada, but it's been 8 years since have become friends but have not met, thus cai is the 白菜 that leader is looking for
 
-### 缺钱总管 [[gnsyiliuba]]
-- 缺钱 lack of money, 总管 butler, for answering everyone's call and being broke all the time
-![[gns 缺钱总管.jpg]]
+![[gnsyiliuba#缺钱总管 gnsyiliuba]]
 
-### 糊涂战神 [[dongfunbubai]]
-- 糊涂confused, bewildered, 战神 god of war, for chasing heirloom stats, doing count downs the wrong way, and "let me change something real quick"
-![[dfbb 糊涂战神.jpg]]
+![[dongfunbubai#糊涂战神 dongfunbubai]]
 
-### 躺枪师兄 [[lonerexlapis]]
-- 躺枪literally meaning lie down spear, here it means someone who is innocent but always takes the blame,师兄is sect older brother, so this is for he dies by ping always at half time and can't even have his name cause he is called dfbb
-![[rex 躺枪师兄.jpg]]
-### 出图仙人 [[hekapider]]
-- 出图 out put pictures 仙人Immortal, for giving us too many cute emotes and ai pictures
-![[heka 出图仙人.jpg]]
-### 有肌王子 [[soulren|Soul]]
-- 有肌have muscle王子 prince, 有肌sounds exactly the same as 有机, which means organic, so a prince with muscle who is wholesome, i thought 腹肌王子 first, 腹肌being abs, but then thought it was too on the nose
-![[soul 有肌王子.jpg]]
-### 能工窍酱 [[weiyun 组玮芸]]
-- comes from idiom 能工巧匠， meaning a greatly skilled craftsman, i change 巧 to 窍， only tonally different, 窍 is the name for harmonic core in chinese 八音窍，cause weiyun also has cores
-![[wei 能工窍酱.jpg]]
+![[lonerexlapis#躺枪师兄 lonerexlapis]]
 
-### 天外豪氪 [[SweatyAura]]
-- 天外 dropped out of sky 豪氪 generous guest, 豪客 is the real chinese word that means a generous guest, i swapped 氪for客， as 氪金 in chinese means spend a lot of money usually in games, so aura is a whale who dropped out of the sky to our guild
-### 常乐施主 [[gleefulboidae]], [[yibaishi]], [[LaoLongfeng]]
-- Glee's initial title is 常乐施主，always happy donor, for battlepass contribution, then yi and lao wanted to do that for writing too, so i initially made a title for them each, 破阵夫人 and 推塔将军，breaking through lady and push the tower down general, but then guild has a limit of how many titles you can have, i can only put them all under 常乐施主
-### 浴血女凰 [[faeonix|Fae]]
-- 浴血is the chinese name for the legend difficulty mode, literally meaning bathed in blood, 女凰sounds the same as 女皇，which is empress, 凰 is a female phoenix
+![[hekapider#出图仙人 hekapider]]
+
+![[soulren#有肌王子 soulren Soul]]
+
+![[weiyun 组玮芸#能工窍酱 weiyun 组玮芸]]
+
+![[SweatyAura#天外豪氪 SweatyAura]]
+
+![[gleefulboidae#常乐施主 gleefulboidae]]
+
+![[yibaishi#破阵夫人 and 推塔将军 yibaishi LaoLongfeng]]
+
+![[faeonix#浴血女凰 faeonix Fae]]
+
 
 ## Award Season 
 Thank you to all of the sponsors and organizers.  Congratulations to all of the winners

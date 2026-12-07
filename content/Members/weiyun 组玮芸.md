@@ -3,6 +3,7 @@ GameID: "2112394246"
 Timezone (UTC): UTC+1
 aliases:
   - 组玮芸-ZuWeiyun
+  - 能工窍酱
 Alt:
   - "[[花晨光]]"
 Masked Troupe name: DiRayne
@@ -45,6 +46,7 @@ Guild Position:
   - Commander
 WWM Player: true
 homestead:
+Guild Title: 能工窍酱
 ---
 
 Gameid: 2112394246
@@ -96,3 +98,8 @@ Ext Description:  null
 ### Writing
 
 [[The Heavenly Art of building a temple without going crazy in the process.pdf]] by wei
+
+# Year One Title
+### 能工窍酱 [[weiyun 组玮芸]]
+- comes from idiom 能工巧匠， meaning a greatly skilled craftsman, i change 巧 to 窍， only tonally different, 窍 is the name for harmonic core in chinese 八音窍，cause weiyun also has cores
+![[wei 能工窍酱.jpg]]

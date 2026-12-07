@@ -3,6 +3,7 @@ GameID: "1017819297"
 aka: GLeefulboidae
 aliases:
   - SenoraQu
+  - 常乐施主
 Alt:
 Timezone (UTC): UTC-7
 Masked Troupe name: SenoraQu
@@ -29,6 +30,7 @@ Ext Description:
 img: "[[guild.png]]"
 cover:
 WWM Player: true
+Guild Title: 常乐施主
 ---
 # Profile update
 
@@ -56,3 +58,9 @@ Partner:  null
 Partner - Former: null
 External:  null
 Ext Description:  null
+
+# Year One Title
+### 常乐施主 [[gleefulboidae]]
+- Glee's initial title is 常乐施主，always happy donor, for battlepass contribution
+
+

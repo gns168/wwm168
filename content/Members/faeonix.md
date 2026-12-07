@@ -5,6 +5,8 @@ aliases:
   - Fae
   - Empress
   - Queen
+  - 长老
+  - 浴血女凰
 Alt:
   - "[[Faevyrn]]"
 Masked Troupe name:
@@ -39,7 +41,7 @@ cover: "![[faeonix.png]]"
 WWM Player: true
 homestead: SHARE1d32790b0bbb688a
 steam: "847699058"
-Guild Title: 长老
+Guild Title: 长老, 浴血女凰
 ---
 # Profile update
 
@@ -75,3 +77,7 @@ Ext Description:  null
 # Lore
 ![[Faeonix Lore]]
 ![[content/Lore/Faeonix_The_Runaway_Empress.pdf|Faeonix_The_Runaway_Empress]]
+
+# Year One Title
+### 浴血女凰 [[faeonix|Fae]]
+- 浴血is the chinese name for the legend difficulty mode, literally meaning bathed in blood, 女凰sounds the same as 女皇，which is empress, 凰 is a female phoenix

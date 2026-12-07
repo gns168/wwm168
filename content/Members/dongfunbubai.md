@@ -3,6 +3,8 @@ GameID: "1078411910"
 aliases:
   - DFBB
   - DongFanBuBai
+  - 长老
+  - 糊涂战神
 Alt:
 Timezone (UTC): UTC+5
 Path - main:
@@ -40,7 +42,7 @@ Ext Description:
 cover: "![[dfbb.png]]"
 WWM Player: true
 steam: "47035576"
-Guild Title: 长老
+Guild Title: 长老, 糊涂战神
 ---
 # Profile update
 
@@ -96,3 +98,8 @@ Ext Description:  null
 ## Background
 ![[DFBB lore]]
 ![[DFBB Adventures]]
+
+# Year One Title
+### 糊涂战神 [[dongfunbubai]]
+- 糊涂confused, bewildered, 战神 god of war, for chasing heirloom stats, doing count downs the wrong way, and "let me change something real quick"
+![[dfbb 糊涂战神.jpg]]

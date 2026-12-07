@@ -1,7 +1,9 @@
 ---
 GameID: 2034024007
 aka:
-aliases: Baoyu
+aliases:
+  - Baoyu
+  - 长老
 Alt: "[[媚璇Meixuan]]"
 Timezone (UTC): UTC+1
 Masked Troupe name:

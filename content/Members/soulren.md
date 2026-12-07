@@ -7,6 +7,7 @@ aliases:
   - soul-ren
   - Divine Healer
   - MVP
+  - 有肌王子
 Alt:
 Timezone (UTC): (EDT) UTC-4, (EST) UTC-5.
 Masked Troupe name:
@@ -38,6 +39,7 @@ img: "[[soulren2.png]]"
 cover: "![[soulren2.png]]"
 WWM Player: true
 steam: "58492671"
+Guild Title: 有肌王子
 ---
 
 Gameid: 1072033109
@@ -78,3 +80,9 @@ Ext Description:  null
 
 ### Writing
 [[Ab-solute Joy poem by Soul.pdf]] by soul
+
+# Year One Title
+
+### 有肌王子 [[soulren|Soul]]
+- 有肌have muscle王子 prince, 有肌sounds exactly the same as 有机, which means organic, so a prince with muscle who is wholesome, i thought 腹肌王子 first, 腹肌being abs, but then thought it was too on the nose
+![[soul 有肌王子.jpg]]

@@ -2,6 +2,7 @@
 GameID: "1082940367"
 aliases:
   - LoneRexLapis
+  - 躺枪师兄
 Alt:
   - "[[prymerex]]"
 Timezone (UTC): UTC-5
@@ -40,6 +41,7 @@ Guild Position:
   - Commander
 cover: "![[rex2.png]]"
 WWM Player: true
+Guild Title: 躺枪师兄
 ---
 
 # Profile update
@@ -74,3 +76,9 @@ Ext Description:  null
 ![[rex.png]]
 ![[rex2.png]]
 ![[rex3.png]]
+
+# Year One Title
+
+### 躺枪师兄 [[lonerexlapis]]
+- 躺枪literally meaning lie down spear, here it means someone who is innocent but always takes the blame,师兄is sect older brother, so this is for he dies by ping always at half time and can't even have his name cause he is called dfbb
+![[rex 躺枪师兄.jpg]]
