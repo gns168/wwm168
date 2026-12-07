@@ -37,9 +37,9 @@ A joke between [[leader]] (拱菜社猪) and [[cai cai 采采卷耳]] (在逃白
 ## Award Season 
 Thank you to all of the sponsors and organizers.  Congratulations to all of the winners
 1. BP: [[gns]], [[soulren|Soul]], [[lonerexlapis|LoneRexLapis]], [[weiyun 组玮芸]], [[dongfunbubai|DongFanBuBai]], [[hekapider|heka]]
-2. BP: 
-3. Skin: 
-4. Monthly Pass: 
+2. BP: [[faeonix|Fae]]
+3. Skin: [[Izrabella]]
+4. Monthly Pass: xiaoyao, guizhi, [[小卢宝|Xiao]]
 
 ## PHOTOGRAPHY COMPETITION
 1. 60 Pearl Skin: [[cai cai 采采卷耳]] [[小卢宝|Xiao]] [[weiyun 组玮芸]] [[soulren|Soul]] [[beef 牛雨瀮|beef]] [[gnsyiliuba]] [[meijialin]] [[lonerexlapis]] [[jinbanruo]] [[gongshangjue]] [[dongfunbubai]] [[dajhi]] [[baoyu 宝玉|Baoyu]] [[hekapider]] [[changminglai]] [[faeonix|Fae]] [[Nimm-]] [[nhatthao]] [[avenuex 顾明]]
@@ -51,7 +51,7 @@ Thank you to all of the sponsors and organizers.  Congratulations to all of the 
 ![[y1 f16.png]]
 
 ## Writing Submissions
-1. BP: 
+1. BP: [[faeonix]] [[weiyun 组玮芸]]
 
 # Contest & Rules
 
