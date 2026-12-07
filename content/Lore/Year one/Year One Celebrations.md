@@ -17,16 +17,25 @@ A joke between [[leader]] (拱菜社猪) and [[cai cai 采采卷耳]] (在逃白
 
 ### 缺钱总管 [[gnsyiliuba]]
 - 缺钱 lack of money, 总管 butler, for answering everyone's call and being broke all the time
+![[gns 缺钱总管.jpg]]
+
 ### 糊涂战神 [[dongfunbubai]]
 - 糊涂confused, bewildered, 战神 god of war, for chasing heirloom stats, doing count downs the wrong way, and "let me change something real quick"
+![[dfbb 糊涂战神.jpg]]
+
 ### 躺枪师兄 [[lonerexlapis]]
 - 躺枪literally meaning lie down spear, here it means someone who is innocent but always takes the blame,师兄is sect older brother, so this is for he dies by ping always at half time and can't even have his name cause he is called dfbb
+![[rex 躺枪师兄.jpg]]
 ### 出图仙人 [[hekapider]]
 - 出图 out put pictures 仙人Immortal, for giving us too many cute emotes and ai pictures
+![[heka 出图仙人.jpg]]
 ### 有肌王子 [[soulren|Soul]]
 - 有肌have muscle王子 prince, 有肌sounds exactly the same as 有机, which means organic, so a prince with muscle who is wholesome, i thought 腹肌王子 first, 腹肌being abs, but then thought it was too on the nose
+![[soul 有肌王子.jpg]]
 ### 能工窍酱 [[weiyun 组玮芸]]
 - comes from idiom 能工巧匠， meaning a greatly skilled craftsman, i change 巧 to 窍， only tonally different, 窍 is the name for harmonic core in chinese 八音窍，cause weiyun also has cores
+![[wei 能工窍酱.jpg]]
+
 ### 天外豪氪 [[SweatyAura]]
 - 天外 dropped out of sky 豪氪 generous guest, 豪客 is the real chinese word that means a generous guest, i swapped 氪for客， as 氪金 in chinese means spend a lot of money usually in games, so aura is a whale who dropped out of the sky to our guild
 ### 常乐施主 [[gleefulboidae]], [[yibaishi]], [[LaoLongfeng]]
