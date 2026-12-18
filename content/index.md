@@ -17,13 +17,13 @@ img: "[[guild.png]]"
 >|Members:| ![[avenueXtra.csv]]|
 >|Discord: | https://discord.gg/HE6P7NMqY |
 
-![[guild splash.png]]
+![[2026 xmas photo.png]]
 
 ---
-![[Year One Celebrations]]
-
 
 ![[Latest News#Latest News]]
+
+
 
 ---
 # Composition

@@ -2,6 +2,8 @@
 
 ### AvenueXtra One Year Celebration
 
+![[Year One Celebrations]]
+
 #### Contests
 * Details in Discord or [[Year One Celebrations]]
 	* Thank you to all of the sponsors and organizers.  Congratulations to all of the winners

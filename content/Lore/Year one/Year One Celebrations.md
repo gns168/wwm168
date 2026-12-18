@@ -4,16 +4,16 @@ As told by [[lonerexlapis]]:
 
 On an auspicious day—the sixth of the twelfth month in the year two thousand and twenty-six—the **Twelve-Six Cosmic Syzygy** came to pass. Beneath that rare alignment, the very fabric of time and space bent, leaving reality subtly, irrevocably altered.  via gemini
 
+Video of festivities in discord: 
+https://discordapp.com/channels/1449169318482022586/1572373603687866458
+
 ## Titles 
 ### 长老
 Congrats to the following Elders that were with [[avenuex 顾明|Leader]] from the start
 - Zero day elder: [[Jianggui]]
 - Day one elder: [[Serilmpala]] [[gongshangjue]] [[baoyu 宝玉|Baoyu]] [[faeonix|Fae]] [[dongfunbubai]] [[rasamalai]]
 
-### 拱菜社猪, 在逃白菜
-A joke between [[leader]] (拱菜社猪) and [[cai cai 采采卷耳]] (在逃白菜)
-	- Leader is the pig that is foraging for vegetable, 猪拱白菜
-	- Since leader convinced cai to come to Canada, but it's been 8 years since have become friends but have not met, thus cai is the 白菜 that leader is looking for
+![[cai cai 采采卷耳#拱菜社猪, 在逃白菜]]
 
 ![[gnsyiliuba#缺钱总管 gnsyiliuba]]
 

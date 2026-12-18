@@ -55,3 +55,10 @@ Ext Description:  undefined
 ![[cai4.jpg]]
 ![[cai2.jpg]]
 ![[cai_leader lore.jpg]]
+
+# Year One Title
+
+### 拱菜社猪, 在逃白菜
+A joke between [[leader]] (拱菜社猪) and [[cai cai 采采卷耳]] (在逃白菜)
+	- Leader is the pig that is foraging for vegetable, 猪拱白菜
+	- Since leader convinced cai to come to Canada, but it's been 8 years since have become friends but have not met, thus cai is the 白菜 that leader is looking for

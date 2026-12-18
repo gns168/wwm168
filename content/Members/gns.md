@@ -88,6 +88,11 @@ Ext Description:  Google drive containing guild member profiles, team rosters an
 ![[gns lore]]
 
 ---
+## OG VS Harem
+
+![[og vs.jpg]]
+
+---
 ## Year One contest entry
 
 ### Writing
