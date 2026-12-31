@@ -6,8 +6,19 @@
 ![[2026 xmas sleigh.png]]
 ![[2026 xmas slide.png]]
 
-### Cai's twitch.tv
-我正在 Twitch 上直播，快来加入吧！ [https://www.twitch.tv/caicaimusicpot?sr=a](https://www.twitch.tv/caicaimusicpot?sr=a "https://www.twitch.tv/caicaimusicpot?sr=a")
+### Guild MVP
+
+![[skyward bond week1.png]]
+![[guild mvp week1.png]]
+
+![[meijialin#Poem by meijialin]]
+
+### 20261220 onlyfriends vs after party
+
+Thanks [[hekapider]] and [[soulren|Soul]]
+
+![[onlyfriends vs.png]]
+
 
 ### 🎄 AvenueXtra Holiday Fiesta 🎄
 

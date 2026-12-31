@@ -2,7 +2,7 @@
 ## OG
 ![[og vs.jpg]]
 
-- ?, [[tierce]], [[gns]]
+- reika'ishyeal, [[tierce]], [[gnsyiliuba]]
 
 ## Current
 168, akermika, nenya, jin, mei

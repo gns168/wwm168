@@ -59,3 +59,18 @@ Ext Description:  null
 
 ---
 ![[meijialin.png]]
+
+
+---
+# Lore
+
+## Poem by [[meijialin]]
+
+I spent my evenings counting glows, 
+Pricing threads and velvet bows. 
+Scrolling the banner never to buy, 
+To dress a shadow distant and nigh. 
+So I dimmed the screen and stepped away, 
+And donned my rags, soft and gray. 
+Let the rare silks keep their shine, 
+I find the room is warm and mine.

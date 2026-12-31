@@ -62,3 +62,6 @@ Ext Description:  undefined
 A joke between [[leader]] (拱菜社猪) and [[cai cai 采采卷耳]] (在逃白菜)
 	- Leader is the pig that is foraging for vegetable, 猪拱白菜
 	- Since leader convinced cai to come to Canada, but it's been 8 years since have become friends but have not met, thus cai is the 白菜 that leader is looking for
+
+### Cai's twitch.tv
+我正在 Twitch 上直播，快来加入吧！ [https://www.twitch.tv/caicaimusicpot?sr=a](https://www.twitch.tv/caicaimusicpot?sr=a "https://www.twitch.tv/caicaimusicpot?sr=a")
